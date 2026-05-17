@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls *)",
+      "Bash(find C:\\\\\\\\Users\\\\\\\\sakur\\\\\\\\OneDrive\\\\\\\\ドキュメント\\\\\\\\AIエンジニア学習\\\\\\\\furflow-mini-claude-code *)",
+      "Bash(find \"C:\\\\\\\\Users\\\\\\\\sakur\\\\\\\\OneDrive\\\\\\\\ドキュメント\\\\\\\\AIエンジニア学習\\\\\\\\projectflow-mini-claude-code\\\\\\\\src\" -type f -name \"*.ts*\" -o -name \"*.css\")"
+    ]
+  }
+}
